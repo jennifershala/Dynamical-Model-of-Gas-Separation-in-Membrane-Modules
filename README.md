@@ -1,6 +1,6 @@
 All MATLAB files with the same suffix are required to run the "main" files with the same suffix. 
 I.e. project_counter needs dimensionlessTime_counter, flowCalculator_counter, model_SS_counter and model_counter to run properly.
-Same is true for the regular co-current model and the counter-current model. 
+Same is thus true for the regular co-current model and the counter-current model for multi-component feed. 
 Only exception is one util for co-current, which is simply named dimensionlessTime.
 
 The functions for dimensionlessTime and flowCalculator are in the folder utils, and the model themselves are in the folder models.
